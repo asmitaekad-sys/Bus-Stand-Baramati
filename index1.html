@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Baramati Bus Stand</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: linear-gradient(135deg, #6a8dff, #8b5cf6, #5eead4);
+      display: grid;
+      place-items: center;
+      padding: 16px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 1000px;
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: 22px;
+      padding: clamp(16px, 4vw, 30px);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: clamp(26px, 6vw, 44px);
+      color: #1f3c88;
+      margin: 6px 0 6px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #666;
+      font-size: clamp(14px, 3.5vw, 18px);
+      margin-bottom: 14px;
+    }
+
+    .image-box {
+      text-align: center;
+      margin: 16px 0 8px;
+    }
+
+    .image-box img {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+      object-fit: cover;
+    }
+
+    .caption {
+      margin-top: 10px;
+      font-style: italic;
+      font-size: clamp(14px, 3.5vw, 18px);
+      color: #444;
+    }
+
+    .actions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin: 14px 0 6px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-align: center;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 6px 14px rgba(37, 99, 235, 0.35);
+      transition: transform .15s ease, box-shadow .15s ease, opacity .15s ease;
+    }
+
+    .btn.secondary {
+      background: linear-gradient(135deg, #0ea5e9, #22c55e);
+      box-shadow: 0 6px 14px rgba(14, 165, 233, 0.35);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(0,0,0,.25);
+      opacity: .95;
+    }
+
+    .section {
+      margin-top: 22px;
+    }
+
+    .section h2 {
+      font-size: clamp(18px, 4.5vw, 24px);
+      color: #1f3c88;
+      margin-bottom: 8px;
+      border-left: 4px solid #6366f1;
+      padding-left: 10px;
+    }
+
+    .section p {
+      line-height: 1.7;
+      font-size: clamp(14px, 3.5vw, 17px);
+      color: #333;
+      margin: 8px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .box {
+      background: #f4f7ff;
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: 0 6px 12px rgba(0,0,0,.12);
+    }
+
+    .box h3 {
+      margin: 0 0 6px;
+      color: #4338ca;
+      font-size: clamp(15px, 3.5vw, 18px);
+    }
+
+    .box ul {
+      padding-left: 18px;
+      margin: 0;
+      font-size: clamp(13px, 3.2vw, 15px);
+    }
+
+    .map-wrap {
+      margin-top: 10px;
+      width: 100%;
+      height: 320px;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 18px rgba(0,0,0,.25);
+    }
+
+    footer {
+      margin-top: 26px;
+      text-align: center;
+      color: #666;
+      font-size: clamp(12px, 3vw, 14px);
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card">
+    <h1>🚍 Baramati Bus Stand</h1>
+    <div class="subtitle">A major transport hub in Baramati, Maharashtra</div>
+
+    <div class="image-box">
+      <img src="images.jpg" alt="Baramati Bus Stand">
+      <div class="caption">“Connecting Baramati to dreams, destinations, and daily life.”</div>
+    </div>
+
+    <div class="actions">
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Baramati+Bus+Stand" target="_blank">📍 View on Google Maps</a>
+      <a class="btn secondary" href="https://msrtc.maharashtra.gov.in/" target="_blank">🚌 MSRTC Website</a>
+    </div>
+
+    <section class="section">
+      <h2>Overview</h2>
+      <p>
+        Baramati Bus Stand is a central public transport terminal serving daily commuters, students,
+        and intercity travelers. Operated under MSRTC, it connects Baramati with Pune district and
+        nearby cities and villages.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Routes & Frequency</h2>
+      <div class="grid">
+        <div class="box">
+          <h3>Intercity Routes</h3>
+          <ul>
+            <li>Baramati ↔ Pune</li>
+            <li>Baramati ↔ Solapur</li>
+            <li>Baramati ↔ Phaltan</li>
+            <li>Baramati ↔ Indapur</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Local & Rural</h3>
+          <ul>
+            <li>Bhigwan</li>
+            <li>Nira</li>
+            <li>Malegaon</li>
+            <li>Nearby villages</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Bus Types</h3>
+          <ul>
+            <li>Ordinary</li>
+            <li>Express</li>
+            <li>Shivshahi (select routes)</li>
+            <li>Night services (limited)</li>
+          </ul>
+        </div>
+      </div>
+      <p>
+        Peak hours are early morning and evening. On weekends and festivals, arrive early.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Facilities & Accessibility</h2>
+      <div class="grid">
+        <div class="box">
+          <h3>Passenger Facilities</h3>
+          <ul>
+            <li>Waiting hall & seating</li>
+            <li>Drinking water</li>
+            <li>Restrooms</li>
+            <li>Ticket counters & enquiry</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Accessibility</h3>
+          <ul>
+            <li>Wide entries</li>
+            <li>Clear signage</li>
+            <li>Staff assistance</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Nearby Services</h3>
+          <ul>
+            <li>Food stalls & cafés</li>
+            <li>ATMs & medical stores</li>
+            <li>Hotels & lodges</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Scan me and know me</h2>
+      <div class="map-wrap">
+        <iframe
+          src="https://www.google.com/maps?q=Baramati+Bus+Stand&output=embed"
+          width="100%" height="100%" style="border:0;" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+      <p>
+        Use this map to find the exact location and get directions easily from your current place.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Travel Tips</h2>
+      <p>
+        Arrive 15–20 minutes early during peak hours. Keep small change for tickets and snacks.
+        For long routes, check express services at the MSRTC counter.
+      </p>
+    </section>
+
+    <footer>© 2026 | Baramati City Transport Guide</footer>
+  </main>
+
+</body>
+</html>
